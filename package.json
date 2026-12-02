@@ -1,0 +1,14 @@
+{
+  "name": "factory-line-monitor",
+  "private": true,
+  "workspaces": ["server", "web"],
+  "scripts": {
+    "dev": "concurrently -n sim,gateway,processor,api,web -c gray,cyan,magenta,green,blue \"npm run simulator -w server\" \"npm run gateway -w server\" \"npm run processor -w server\" \"npm run api -w server\" \"npm run dev -w web\"",
+    "dev:lite": "concurrently -n sim,server,web -c gray,green,blue \"npm run simulator -w server\" \"npm run all-in-one -w server\" \"npm run dev -w web\"",
+    "test": "npm test -w server && npm test -w web",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

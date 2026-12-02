@@ -1,0 +1,26 @@
+[
+  {
+    "id": 11,
+    "machineId": "weld-01",
+    "type": "MACHINE_FAULT",
+    "severity": "critical",
+    "message": "Robotic Welder reported a fault",
+    "value": null,
+    "raisedAt": "2026-12-01T20:42:10.000Z",
+    "clearedAt": null,
+    "acknowledgedAt": null,
+    "acknowledgedBy": null
+  },
+  {
+    "id": 12,
+    "machineId": "paint-01",
+    "type": "OVER_TEMPERATURE",
+    "severity": "warning",
+    "message": "Paint Booth temperature 52.4 °C is above the 45 °C limit",
+    "value": 52.4,
+    "raisedAt": "2026-12-01T20:43:10.000Z",
+    "clearedAt": null,
+    "acknowledgedAt": null,
+    "acknowledgedBy": null
+  }
+]

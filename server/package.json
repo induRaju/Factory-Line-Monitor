@@ -1,0 +1,35 @@
+{
+  "name": "server",
+  "private": true,
+  "scripts": {
+    "simulator": "tsx src/simulator.ts",
+    "gateway": "tsx src/gateway.ts",
+    "processor": "tsx src/processor.ts",
+    "api": "tsx src/api.ts",
+    "all-in-one": "tsx src/all-in-one.ts",
+    "migrate": "tsx src/migrate.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "jest --runInBand",
+    "test:kafka": "jest --runInBand --testPathIgnorePatterns=/node_modules/ test/kafka.integration.test.ts"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "kafkajs": "^2.2.4",
+    "mqtt": "^5.10.0",
+    "pg": "^8.13.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8.11.10",
+    "@types/supertest": "^6.0.2",
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0",
+    "ts-jest": "^29.2.5",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "cnc-01",
+    "name": "CNC Mill 1",
+    "type": "cnc_mill",
+    "line": "line1",
+    "maxTemperatureC": 75,
+    "maxVibrationMmS": 7.1,
+    "latest": {
+      "ts": "2026-12-01T20:44:10.000Z",
+      "temperatureC": 58.2,
+      "vibrationMmS": 3.1,
+      "spindleRpm": 9000,
+      "partsCount": 400,
+      "state": "running"
+    },
+    "openAlerts": 0,
+    "partsLastHour": 118
+  },
+  {
+    "id": "cnc-02",
+    "name": "CNC Mill 2",
+    "type": "cnc_mill",
+    "line": "line1",
+    "maxTemperatureC": 75,
+    "maxVibrationMmS": 7.1,
+    "latest": {
+      "ts": "2026-12-01T20:44:10.000Z",
+      "temperatureC": 61.0,
+      "vibrationMmS": 3.7,
+      "spindleRpm": 9000,
+      "partsCount": 400,
+      "state": "running"
+    },
+    "openAlerts": 0,
+    "partsLastHour": 121
+  },
+  {
+    "id": "conv-01",
+    "name": "Main Conveyor",
+    "type": "conveyor",
+    "line": "line1",
+    "maxTemperatureC": 60,
+    "maxVibrationMmS": 4.5,
+    "latest": {
+      "ts": "2026-12-01T20:44:10.000Z",
+      "temperatureC": 38.1,
+      "vibrationMmS": 2.0,
+      "spindleRpm": 9000,
+      "partsCount": 400,
+      "state": "running"
+    },
+    "openAlerts": 0,
+    "partsLastHour": 0
+  },
+  {
+    "id": "paint-01",
+    "name": "Paint Booth",
+    "type": "paint_booth",
+    "line": "line1",
+    "maxTemperatureC": 45,
+    "maxVibrationMmS": 2.8,
+    "latest": {
+      "ts": "2026-12-01T20:44:10.000Z",
+      "temperatureC": 52.4,
+      "vibrationMmS": 0.9,
+      "spindleRpm": 9000,
+      "partsCount": 400,
+      "state": "running"
+    },
+    "openAlerts": 0,
+    "partsLastHour": 176
+  },
+  {
+    "id": "press-01",
+    "name": "Stamping Press",
+    "type": "press",
+    "line": "line1",
+    "maxTemperatureC": 65,
+    "maxVibrationMmS": 11.2,
+    "latest": {
+      "ts": "2026-12-01T20:44:10.000Z",
+      "temperatureC": 47.5,
+      "vibrationMmS": 6.6,
+      "spindleRpm": 9000,
+      "partsCount": 400,
+      "state": "running"
+    },
+    "openAlerts": 0,
+    "partsLastHour": 712
+  },
+  {
+    "id": "weld-01",
+    "name": "Robotic Welder",
+    "type": "robot_welder",
+    "line": "line1",
+    "maxTemperatureC": 85,
+    "maxVibrationMmS": 4.5,
+    "latest": {
+      "ts": "2026-12-01T20:44:10.000Z",
+      "temperatureC": 66.3,
+      "vibrationMmS": 1.8,
+      "spindleRpm": 9000,
+      "partsCount": 400,
+      "state": "fault"
+    },
+    "openAlerts": 0,
+    "partsLastHour": 233
+  }
+]

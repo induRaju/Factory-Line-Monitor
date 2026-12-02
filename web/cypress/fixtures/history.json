@@ -1,0 +1,152 @@
+[
+  {
+    "ts": "2026-12-01T20:39:10.000Z",
+    "temperatureC": 40.0,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:39:20.000Z",
+    "temperatureC": 40.4,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:39:30.000Z",
+    "temperatureC": 40.8,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:39:40.000Z",
+    "temperatureC": 41.2,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:39:50.000Z",
+    "temperatureC": 41.6,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:40:00.000Z",
+    "temperatureC": 42.0,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:40:10.000Z",
+    "temperatureC": 42.4,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:40:20.000Z",
+    "temperatureC": 42.8,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:40:30.000Z",
+    "temperatureC": 43.2,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:40:40.000Z",
+    "temperatureC": 43.6,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:40:50.000Z",
+    "temperatureC": 44.0,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:41:00.000Z",
+    "temperatureC": 44.4,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:41:10.000Z",
+    "temperatureC": 44.8,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:41:20.000Z",
+    "temperatureC": 45.2,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:41:30.000Z",
+    "temperatureC": 45.6,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:41:40.000Z",
+    "temperatureC": 46.0,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:41:50.000Z",
+    "temperatureC": 46.4,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:42:00.000Z",
+    "temperatureC": 46.8,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:42:10.000Z",
+    "temperatureC": 47.2,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:42:20.000Z",
+    "temperatureC": 47.6,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:42:30.000Z",
+    "temperatureC": 48.0,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:42:40.000Z",
+    "temperatureC": 48.4,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:42:50.000Z",
+    "temperatureC": 48.8,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:43:00.000Z",
+    "temperatureC": 49.2,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:43:10.000Z",
+    "temperatureC": 49.6,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:43:20.000Z",
+    "temperatureC": 50.0,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:43:30.000Z",
+    "temperatureC": 50.4,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:43:40.000Z",
+    "temperatureC": 50.8,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:43:50.000Z",
+    "temperatureC": 51.2,
+    "vibrationMmS": 0.9
+  },
+  {
+    "ts": "2026-12-01T20:44:00.000Z",
+    "temperatureC": 51.6,
+    "vibrationMmS": 0.9
+  }
+]
